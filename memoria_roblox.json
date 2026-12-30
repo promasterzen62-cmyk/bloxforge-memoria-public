@@ -1,0 +1,52 @@
+{
+  "novedades": [
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "My wizard duel game has no players yet. What would make you quit in the first 5 minutes?",
+      "resumen": "El creador de un juego de duelos de magos pide feedback sobre qué ahuyenta a los jugadores al inicio.",
+      "url": "https://devforum.roblox.com/t/my-wizard-duel-game-has-no-players-yet-what-would-make-you-quit-in-the-first-5-minutes/5055298"
+    },
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "Random persons attacking me",
+      "resumen": "Consulta sobre cómo lidiar con ataques aleatorios o acoso de otros usuarios.",
+      "url": "https://devforum.roblox.com/t/random-persons-attacking-me/5055307"
+    },
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "Rimefang – Ice Dragon Boss Fight stuff",
+      "resumen": "Se muestran avances y recursos visuales sobre un combate contra un jefe dragón de hielo.",
+      "url": "https://devforum.roblox.com/t/rimefang-%E2%80%93-ice-dragon-boss-fight-stuff/5055324"
+    },
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "Experience set to unavailable after users mass reported our experience",
+      "resumen": "Una experiencia fue deshabilitada temporalmente tras sufrir reportes masivos por parte de usuarios.",
+      "url": "https://devforum.roblox.com/t/experience-set-to-unavailable-after-users-mass-reported-our-experience/5055350"
+    },
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "Game removed but the violation doesn&#39;t appear in Issues &amp; appeals (Universe ID 10792009029)",
+      "resumen": "Un desarrollador reporta un juego eliminado cuya infracción no aparece en el panel de apelaciones.",
+      "url": "https://devforum.roblox.com/t/game-removed-but-the-violation-doesnt-appear-issue-appeals-universe-id-10792009029/5055354"
+    },
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "[FREE PLUGIN] Coaster Tool Pack – The All-in-One Roller Coaster Building Plugin for Roblox Studio",
+      "resumen": "Lanzamiento de un plugin gratuito para construir montañas rústicas y complejas en Roblox Studio.",
+      "url": "https://devforum.roblox.com/t/free-plugin-coaster-tool-pack-%E2%80%93-the-all-in-one-roller-coaster-building-plugin-for-roblox-studio/5055369"
+    },
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "Game Age Restrictions",
+      "resumen": "Se discuten nuevas políticas y dudas sobre las restricciones de edad en los juegos.",
+      "url": "https://devforum.roblox.com/t/game-age-restrictions/5055376"
+    },
+    {
+      "fecha": "2026-12-30T03:25:12.352500+00:00",
+      "titulo": "Add a :Clamp() method to NumberRange!",
+      "resumen": "Se propone añadir un método :Clamp() para limitar valores en NumberRange.",
+      "url": "https://devforum.roblox.com/t/add-a-clamp-method-to-numberrange/5055525"
+    }
+  ]
+}
