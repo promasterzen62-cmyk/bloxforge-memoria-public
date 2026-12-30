@@ -1,6 +1,54 @@
 {
   "novedades": [
     {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "Ad Campaign Hosting Issue",
+      "resumen": "Discusión sobre un problema técnico relacionado con el alojamiento de campañas publicitarias.",
+      "url": "https://devforum.roblox.com/t/ad-campaign-hosting-issue/5056483"
+    },
+    {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "Avatars past StreamingTargetRadius gets naked/loses their clothes",
+      "resumen": "Reporte de error donde los avatares pierden su ropa al superar el radio de transmisión.",
+      "url": "https://devforum.roblox.com/t/avatars-past-streamingtargetradius-gets-nakedloses-their-clothes/5056571"
+    },
+    {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "Blacksite Interactive | Hiring a Junior Gameplay Programmer",
+      "resumen": "Anuncio de contratación para un programador de jugabilidad junior en Blacksite Interactive.",
+      "url": "https://devforum.roblox.com/t/blacksite-interactive-hiring-a-junior-gameplay-programmer/5056583"
+    },
+    {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "[Server Authority] My character snaps to the ground and back up mid-jump",
+      "resumen": "Consulta sobre un error de autoridad del servidor donde el personaje se ajusta al suelo en pleno salto.",
+      "url": "https://devforum.roblox.com/t/server-authority-my-character-snaps-to-the-ground-and-back-up-mid-jump/5056605"
+    },
+    {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "PlaceWright - An open source Roblox-compatible game engine",
+      "resumen": "Presentación de PlaceWright, un motor de juego de código abierto compatible con Roblox.",
+      "url": "https://devforum.roblox.com/t/placewright-an-open-source-roblox-compatible-game-engine/5056616"
+    },
+    {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "Blacksite Interactive | Junior Gameplay Programmer",
+      "resumen": "Oferta de trabajo para programador de jugabilidad junior en Blacksite Interactive.",
+      "url": "https://devforum.roblox.com/t/blacksite-interactive-junior-gameplay-programmer/5056620"
+    },
+    {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "Blacksite Interactive | Programming Coordinator",
+      "resumen": "Oferta de empleo para coordinador de programación en Blacksite Interactive.",
+      "url": "https://devforum.roblox.com/t/blacksite-interactive-programming-coordinator/5056628"
+    },
+    {
+      "fecha": "2026-12-30T19:13:04.339727+00:00",
+      "titulo": "Half of my new players quit during their first soccer match. What would make you leave?",
+      "resumen": "Debate sobre las razones por las cuales los nuevos jugadores abandonan un juego de fútbol al principio.",
+      "url": "https://devforum.roblox.com/t/half-of-my-new-players-quit-during-their-first-soccer-match-what-would-make-you-leave/5056645"
+    },
+    {
       "fecha": "2026-12-30T04:17:01.341220+00:00",
       "titulo": "Game removed but the violation doesn't appear in Issues & appeals (Universe ID 10792009029)",
       "resumen": "Reportan un juego eliminado cuya infracción no aparece en la sección de problemas y apelaciones.",
