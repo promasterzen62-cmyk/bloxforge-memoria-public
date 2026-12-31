@@ -1,6 +1,54 @@
 {
   "novedades": [
     {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "Enhanced Parental Controls: PIN-Protected Purchases, Spending Limits &amp; Lockdown Mode",
+      "resumen": "Anuncio de nuevos controles parentales mejorados con PIN, límites de gasto y modo de bloqueo.",
+      "url": "https://devforum.roblox.com/t/enhanced-parental-controls-pin-protected-purchases-spending-limits-lockdown-mode/5058123"
+    },
+    {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "How do I get Roblox moments",
+      "resumen": "Pregunta sobre cómo obtener y utilizar la función de momentos en la plataforma.",
+      "url": "https://devforum.roblox.com/t/how-do-i-get-roblox-moments/5058125"
+    },
+    {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "[Feedback] The Lock – Solo-developed Horror Experience",
+      "resumen": "Petición de comentarios para una experiencia de terror desarrollada por una sola persona.",
+      "url": "https://devforum.roblox.com/t/feedback-the-lock-%E2%80%93-solo-developed-horror-experience/5058128"
+    },
+    {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "20-40 Average CCU on ads. Under 100 Robux made",
+      "resumen": "Análisis sobre el bajo rendimiento de monetización a pesar de obtener usuarios concurrentes mediante anuncios.",
+      "url": "https://devforum.roblox.com/t/20-40-average-ccu-on-ads-under-100-robux-made/5058169"
+    },
+    {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "Clipping through floor when teleporting",
+      "resumen": "Consulta sobre un fallo técnico que hace atravesar el suelo al jugador al teletransportarse.",
+      "url": "https://devforum.roblox.com/t/clipping-through-floor-when-teleporting/5058179"
+    },
+    {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "Default PlayerModule continuously re-enables disabled InputActions",
+      "resumen": "Reporte de error donde el módulo de jugador reactiva constantemente las acciones de entrada desactivadas.",
+      "url": "https://devforum.roblox.com/t/default-playermodule-continuously-re-enables-disabled-inputactions/5058183"
+    },
+    {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "Feedback on my Mech Battle based Game (inspired by Titanfall)",
+      "resumen": "Solicitud de opiniones sobre un juego de batallas de mechas inspirado en Titanfall.",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-mech-battle-based-game-inspired-by-titanfall/5058190"
+    },
+    {
+      "fecha": "2026-12-31T19:39:00.772228+00:00",
+      "titulo": "Should I spend Ad credits on this game",
+      "resumen": "Discusión sobre la conveniencia de invertir créditos publicitarios en un juego específico.",
+      "url": "https://devforum.roblox.com/t/should-i-spend-ad-credits-on-this-game/5058283"
+    },
+    {
       "fecha": "2026-12-30T19:13:04.339727+00:00",
       "titulo": "Ad Campaign Hosting Issue",
       "resumen": "Discusión sobre un problema técnico relacionado con el alojamiento de campañas publicitarias.",
