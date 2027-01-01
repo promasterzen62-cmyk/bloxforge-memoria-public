@@ -1,6 +1,54 @@
 {
   "novedades": [
     {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "SINNER&#39;S GRACE NIGHTMARE SCENE (roblox studio)",
+      "resumen": "Muestran una escena de pesadilla creada en Roblox Studio.",
+      "url": "https://devforum.roblox.com/t/sinners-grace-nightmare-scene-roblox-studio/5059684"
+    },
+    {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "Handmade Blender renders vs AI-stylized thumbnails: which reads better?",
+      "resumen": "Debaten si funcionan mejor las miniaturas hechas en Blender o las generadas por IA.",
+      "url": "https://devforum.roblox.com/t/handmade-blender-renders-vs-ai-stylized-thumbnails-which-reads-better/5059690"
+    },
+    {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "Approved 4 times, hidden again: our game keeps losing discovery and Support won&#39;t say why",
+      "resumen": "Denuncian que su juego aprobado repetidamente sigue perdiendo visibilidad sin explicación.",
+      "url": "https://devforum.roblox.com/t/approved-4-times-hidden-again-our-game-keeps-losing-discovery-and-support-wont-say-why/5059761"
+    },
+    {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "ClipClip: thumbnails, TikToks and Roblox ads for your game, with an MCP for Claude",
+      "resumen": "Herramienta con integración de IA para crear miniaturas, TikToks y anuncios.",
+      "url": "https://devforum.roblox.com/t/clipclip-thumbnails-tiktoks-and-roblox-ads-for-your-game-with-an-mcp-for-claude/5059781"
+    },
+    {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "Feedback on my co-op anomaly game, Notice or Restart",
+      "resumen": "Solicitan opiniones sobre un nuevo juego cooperativo de anomalías.",
+      "url": "https://devforum.roblox.com/t/feedback-on-my-co-op-anomaly-game-notice-or-restart/5059852"
+    },
+    {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "Still major problems with Reserved Server Region Allocation",
+      "resumen": "Persisten fallos graves en la asignación de regiones para servidores reservados.",
+      "url": "https://devforum.roblox.com/t/still-major-problems-with-reserved-server-region-allocation/5059854"
+    },
+    {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "The Hollow app theme background image is missing on the website",
+      "resumen": "Reportan un error donde falta la imagen de fondo del tema The Hollow en la web.",
+      "url": "https://devforum.roblox.com/t/the-hollow-app-theme-background-image-is-missing-on-the-website/5059870"
+    },
+    {
+      "fecha": "2027-01-01T19:36:52.157173+00:00",
+      "titulo": "Surfaced: Use the 2006, Early 2009, 2009, 2013, 2017, and present day studs and surfaces",
+      "resumen": "Nuevos estilos de texturas y superficies retro desde 2006 hasta la actualidad.",
+      "url": "https://devforum.roblox.com/t/surfaced-use-the-2006-early-2009-2009-2013-2017-and-present-day-studs-and-surfaces/5059876"
+    },
+    {
       "fecha": "2026-12-31T19:39:00.772228+00:00",
       "titulo": "Enhanced Parental Controls: PIN-Protected Purchases, Spending Limits &amp; Lockdown Mode",
       "resumen": "Anuncio de nuevos controles parentales mejorados con PIN, límites de gasto y modo de bloqueo.",
