@@ -1,6 +1,54 @@
 {
   "novedades": [
     {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "Unable to submit a new DevEx request because the previous request is still marked as &quot;Pending,&quot; despite having already received the funds",
+      "resumen": "Un usuario reporta un error en DevEx que le impide solicitar un nuevo pago porque el anterior sigue como pendiente a pesar de haber cobrado.",
+      "url": "https://devforum.roblox.com/t/unable-to-submit-a-new-devex-request-because-the-previous-request-is-still-marked-as-pending-despite-having-already-received-the-funds/5061404"
+    },
+    {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "What would you guys think of a chess bot?",
+      "resumen": "Consultan a la comunidad sobre el interés en implementar un bot de ajedrez jugable dentro de experiencias.",
+      "url": "https://devforum.roblox.com/t/what-would-you-guys-think-of-a-chess-bot/5061405"
+    },
+    {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "LocalScript Bypass CoreGui Security Boundary",
+      "resumen": "Advierten sobre un fallo crítico donde un LocalScript logra vulnerar los límites de seguridad de CoreGui.",
+      "url": "https://devforum.roblox.com/t/localscript-bypass-coregui-security-boundary/5061450"
+    },
+    {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "Looking for a Community Manager",
+      "resumen": "Buscan contratar a un administrador de comunidad profesional para gestionar un proyecto de juego.",
+      "url": "https://devforum.roblox.com/t/looking-for-a-community-manager/5061457"
+    },
+    {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "Improving ad performance",
+      "resumen": "Comparan estrategias y consejos prácticos para optimizar el rendimiento de la publicidad dentro de Roblox.",
+      "url": "https://devforum.roblox.com/t/improving-ad-performance/5061498"
+    },
+    {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "Looking for feedback on my roblox game, Get egged!",
+      "resumen": "Un desarrollador pide opiniones y sugerencias para mejorar su nuevo juego llamado 'Get egged!'.",
+      "url": "https://devforum.roblox.com/t/looking-for-feedback-on-my-roblox-game-get-egged/5061526"
+    },
+    {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "Potential Security Concern Regarding Roblox Account Safety",
+      "resumen": "Reportan una posible vulnerabilidad que afecta la seguridad general de las cuentas en la plataforma.",
+      "url": "https://devforum.roblox.com/t/potential-security-concern-regarding-roblox-account-safety/5061602"
+    },
+    {
+      "fecha": "2027-01-02T18:00:18.906978+00:00",
+      "titulo": "Copyright / trademark risk of using the &quot;Roblox Jeep&quot;?",
+      "resumen": "Se discuten los riesgos legales y de marca al usar el vehículo Jeep oficial de Roblox.",
+      "url": "https://devforum.roblox.com/t/copyright-trademark-risk-of-using-the-roblox-jeep/5061645"
+    },
+    {
       "fecha": "2027-01-01T19:36:52.157173+00:00",
       "titulo": "SINNER&#39;S GRACE NIGHTMARE SCENE (roblox studio)",
       "resumen": "Muestran una escena de pesadilla creada en Roblox Studio.",
